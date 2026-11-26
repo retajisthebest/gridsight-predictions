@@ -1,0 +1,28 @@
+id,project_name,developer,state,announced_date,planned_mw,p_build_12mo
+L1,"PNK Group data center, Great Stream Commons (198 Enterprise Blvd)",PNK Group (PNK P2 LLC),PA,2026-03-27,,0.095
+L2,"Elizabeth Township data center campus (Fiore Property, Henderson Rd.)",Hendricks Group Developers LLC (Tim Hendricks),PA,2026-10,,0.008
+L3,Granville Township data center (Loop Road / Middle Road),Pennsylvania Data Center Partners / PowerHouse Data Centers,PA,2026-06,,0.388
+L4,Andover data center (former Newton Airport site),National Land Developers (National Land Development Corp.),NJ,2026-07,,0.095
+L5,Jay mill data center (former Androscoggin Mill),JGT2 Redevelopment (Tony McDonald),ME,2026-03-16,,0.419
+L6,Woodlawn data center (1500 Woodlawn Drive),Security Land and Development LP,MD,2025-12-03,150,0.38
+L7,Riverview Innovation & Technology Campus data center (former Tonawanda Coke),Riverview Innovation & Technology Campus (Jon Williams),NY,2026-05,300,0.109
+L8,Kenwood Tech Center (former Doane Stuart/Kenwood site),"Guild Ventures (EKG Group, Michael-Henry Elghanian-Krayem)",NY,2026-05-22,,0.068
+L9,Meta Mason County data center campus,Meta Platforms,KY,2026-10-13,,0.075
+L10,Lambda MidAmerica Industrial Park data center,Lambda Inc.,OK,2026-09-27,,0.691
+L11,Logan Prairie Data Center,Hut 8 Corp.,IL,2025-12-23,500,0.102
+L12,Heartland Data Center (Logistics Park KC warehouse conversion),DAMAC Digital (DAMAC Group),KS,2026-05,,0.88
+L13,AWS Butler County campus (Trenton annexation site),Amazon Web Services,OH,2026-08-12,,0.16
+L14,Kingston Technology Hub,Thor Equities,GA,2026-09,150,0.551
+L15,Project Eagle (Boling),Amazon Data Services,TX,2026-08-05,,0.864
+L16,Project NG (Killeen Computing and Energy Research Annex),ONMINE (for Four Lazy J Properties),TX,2026-04,,0.226
+L17,AVAIO Digital Leo,AVAIO Digital Partners,AR,2026-01-12,1000,0.862
+L18,Amazon Northwest Louisiana campuses (Caddo/Bossier),STACK Infrastructure (for Amazon),LA,2026-02-23,,0.985
+L19,Oakline at Mill Creek,Verrus,OR,2026-07,,0.281
+L20,Project Taurus,Raeden,CO,2026-03,50,0.619
+L21,Amazon Boardman exascale campus,Amazon,OR,2026-03,1000,0.278
+L22,Rhea Data Blacks Creek campus,Rhea Data (subsidiary of Arevia Power),ID,2026-09,,0.014
+L23,Switch Apex campus (North Las Vegas),Switch,NV,2026-05,,0.74
+L24,Portneuf AI data center (former Hoku site),Lex Developments LLC,ID,2026-05,200,0.016
+L25,Stratos Project (Wonder Valley Utah),O'Leary Digital Utah Development Company (Kevin O'Leary),UT,2026-04,9000,0.045
+L26,Cochise Supercomputer Campus,Tombstone Resources LLC,AZ,2026-11,6000,0.046
+L27,Global AI Windsor campus (former Kodak/Carestream site),Global AI,CO,2026-04,,0.417
